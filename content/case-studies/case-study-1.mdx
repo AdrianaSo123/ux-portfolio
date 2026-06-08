@@ -1,0 +1,144 @@
+---
+slug: "onboarding-activation-redesign"
+title: "Reducing Onboarding Friction to Improve Activation"
+role: "Lead UX Designer"
+timeline: "10 weeks"
+domain: "B2B SaaS"
+impact_summary: "Increased activation by +18% and reduced support tickets by 21%"
+ai_usage_summary: "Used AI for first-pass synthesis, copy variants, and scenario exploration with manual validation"
+---
+
+# Reducing Onboarding Friction to Improve Activation
+
+## 1. Project Snapshot
+- Timeline: 10 weeks
+- Role: Lead UX Designer
+- Team: 1 PM, 3 engineers, 1 data analyst
+- Domain: B2B SaaS onboarding
+- Constraints: legacy information architecture, limited engineering bandwidth, high support load
+
+## 2. Problem and Opportunity
+- User pain: New users were unsure which setup steps were required versus optional, causing drop-off before first value.
+- Business problem: Activation and trial-to-paid conversion were below target, and support tickets were high in week 1.
+- Strategic importance: Improving activation was a top roadmap objective tied directly to retention and revenue.
+
+## 3. Goals and Metrics
+- Baseline metrics:
+  - Activation within first session: 34%
+  - Week-1 support tickets tied to setup: 100 baseline index
+  - Time-to-first-key-action: 18 minutes median
+- Target metrics:
+  - Activation target: >= 40%
+  - Support reduction target: >= 15%
+  - Time-to-first-key-action: <= 14 minutes median
+- Hypotheses:
+  1. Clarifying required steps and showing progress would reduce uncertainty and abandonment.
+  2. Contextual guidance would reduce avoidable support requests.
+
+## 4. Process and Methods
+- Research methods:
+  - Funnel analysis
+  - Support ticket tagging review
+  - 8 moderated onboarding usability sessions
+- Synthesis approach:
+  - Themed friction points by decision moment (setup, permissions, configuration)
+  - Mapped friction severity against activation impact
+- Ideation process:
+  - Created three onboarding flow options with different levels of guidance
+- Prototyping and testing:
+  - Tested clickable prototypes with 6 participants
+  - Ran stakeholder review with PM and engineering for feasibility
+
+## 5. AI Contribution and Validation
+- AI used for:
+  - First-pass clustering of interview notes
+  - Drafting alternative microcopy variants for setup instructions
+  - Generating edge-case scenarios for onboarding interruptions
+- Prompting/workflow approach:
+  - Provided anonymized note excerpts and asked for theme candidates and copy options
+  - Used explicit constraints: clarity, brevity, and action orientation
+- Validation against evidence:
+  - Checked all suggested themes against raw notes
+  - Rejected copy variants that introduced ambiguous language
+- What was rejected and why:
+  - Rejected high-verbosity instruction sets that increased cognitive load
+  - Rejected one AI-suggested step order due to technical dependency conflicts
+- Measured gains:
+  - Reduced synthesis draft time by approximately 35%
+  - Produced 3x more copy alternatives in the same workshop window
+
+## 6. Key Decisions
+- Decision 1: Introduce a required-vs-optional step model in the onboarding checklist.
+- Decision 2: Add progressive disclosure for advanced configuration instead of front-loading complexity.
+- Tradeoff summary:
+  - Chose slightly longer checklist visibility in exchange for lower abandonment risk and clearer expectations.
+
+## 7. Solution
+- End-to-end flow:
+  1. Welcome and role selection
+  2. Required setup checklist with progress indicator
+  3. Contextual inline help and smart defaults
+  4. Optional advanced setup section
+  5. Confirmation state with next best action
+- Key interaction patterns:
+  - Persistent progress tracker
+  - Inline validation and error prevention
+  - Context-sensitive help panel
+- System considerations:
+  - Reused existing form primitives
+  - Defined two new reusable components for checklist and help tips
+
+## 8. Delivery and Collaboration
+- PM collaboration:
+  - Co-defined success metrics and launch experiment scope
+- Engineering collaboration:
+  - Prioritized high-impact steps for initial release to fit sprint capacity
+- Stakeholder alignment:
+  - Weekly review cadence with product and support leads
+
+## 9. Outcome and Impact
+- KPI outcomes:
+  - Activation increased from 34% to 40.1% (+18% relative)
+  - Week-1 setup support tickets decreased by 21%
+  - Median time-to-first-key-action improved from 18 to 13.7 minutes
+- Qualitative outcomes:
+  - Users reported improved clarity around required steps
+- Organizational outcomes:
+  - Support team used new onboarding structure to improve help center content
+
+## 10. Reflection
+- What worked:
+  - Prioritizing clarity and progress feedback addressed core uncertainty quickly
+- What did not:
+  - Initial version still used too much helper text in one step
+- What I would change next:
+  - Add role-based onboarding presets earlier in the flow
+
+## 11. Startup Lens
+- Fastest path to value:
+  - Focused on highest-dropoff steps first rather than full flow redesign
+- Scope reductions:
+  - Deferred advanced personalization to post-launch
+- Risk mitigation in low-resource context:
+  - Reused existing components and limited net-new engineering work
+
+## 12. Scale Lens
+- Governance/stakeholder model:
+  - Aligned support, PM, and engineering on a shared definitions document
+- Accessibility/compliance:
+  - Ensured keyboard access and readable status messaging
+- Design system leverage:
+  - Added reusable checklist and tip patterns for future flows
+- Change management:
+  - Documented rollout notes for support and onboarding teams
+
+## Evidence Blocks
+- Before/after artifacts:
+  - Before: fragmented setup screens without required-step signaling
+  - After: unified required-step checklist and contextual guidance
+- Research synthesis excerpts:
+  - Primary failure mode: users could not identify minimum completion path
+- Iteration notes:
+  - Reduced copy density after first usability round
+- AI-to-final comparison notes:
+  - AI-generated copy provided breadth, but final wording was edited for specificity and reduced ambiguity

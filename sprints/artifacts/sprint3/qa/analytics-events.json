@@ -1,0 +1,99 @@
+{
+  "summary": {
+    "total": 6,
+    "valid": 6,
+    "invalid": 0,
+    "eventTypeCoverage": {
+      "view_work_click": true,
+      "case_study_open": true,
+      "contact_click": true,
+      "resume_download": true
+    }
+  },
+  "validations": [
+    {
+      "event": {
+        "event_name": "view_work_click",
+        "page_path": "/",
+        "timestamp": "2026-06-08T18:37:33.292Z",
+        "device_type": "desktop",
+        "cta_location": "home_hero"
+      },
+      "validation": {
+        "valid": true,
+        "missingCommon": [],
+        "missingSpecific": []
+      }
+    },
+    {
+      "event": {
+        "event_name": "case_study_open",
+        "page_path": "/work/onboarding-activation-redesign",
+        "timestamp": "2026-06-08T18:37:33.434Z",
+        "device_type": "desktop",
+        "case_study_slug": "onboarding-activation-redesign"
+      },
+      "validation": {
+        "valid": true,
+        "missingCommon": [],
+        "missingSpecific": []
+      }
+    },
+    {
+      "event": {
+        "event_name": "case_study_open",
+        "page_path": "/work/onboarding-activation-redesign",
+        "timestamp": "2026-06-08T18:37:33.434Z",
+        "device_type": "desktop",
+        "case_study_slug": "onboarding-activation-redesign"
+      },
+      "validation": {
+        "valid": true,
+        "missingCommon": [],
+        "missingSpecific": []
+      }
+    },
+    {
+      "event": {
+        "event_name": "contact_click",
+        "page_path": "/contact",
+        "timestamp": "2026-06-08T18:37:34.146Z",
+        "device_type": "desktop",
+        "channel_type": "email"
+      },
+      "validation": {
+        "valid": true,
+        "missingCommon": [],
+        "missingSpecific": []
+      }
+    },
+    {
+      "event": {
+        "event_name": "contact_click",
+        "page_path": "/contact",
+        "timestamp": "2026-06-08T18:37:34.176Z",
+        "device_type": "desktop",
+        "channel_type": "linkedin"
+      },
+      "validation": {
+        "valid": true,
+        "missingCommon": [],
+        "missingSpecific": []
+      }
+    },
+    {
+      "event": {
+        "event_name": "resume_download",
+        "page_path": "/resume",
+        "timestamp": "2026-06-08T18:37:34.914Z",
+        "device_type": "desktop",
+        "file_version": "v1.0"
+      },
+      "validation": {
+        "valid": true,
+        "missingCommon": [],
+        "missingSpecific": []
+      }
+    }
+  ]
+}
